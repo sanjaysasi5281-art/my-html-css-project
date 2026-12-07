@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact us - Vora restaurent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Caveat:wght@400..700&family=Kaushan+Script&family=Lemon&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+VIC:wght@100..400&family=Roboto+Slab:wght@100..900&family=Seymour+One&display=swap" rel="stylesheet">
+</head>
+<style>
+    body{
+        background-color: black;
+    }
+    .nav{
+        text-align: right;
+    }
+    .nava{
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    .heading{
+        color: bisque;
+        text-align: center;
+        text-decoration:underline;
+    }
+    .subheading{
+        color: blanchedalmond;
+        text-align: center;
+    }
+    .location{
+        padding: 20px;
+        color:black;
+        display: flex;
+        gap: 30px;
+        font-size: larger;
+    }
+    .card{
+         width: 300px;
+        height: 180px;
+        background-image: url(images/contactcardbg.png);
+        background-position: center;
+        border-radius: 20px;
+        box-sizing: border-box;
+        text-align: center;
+    }
+    .msge{
+        padding: 20px;
+        color: bisque;
+        font-size: xx-large;
+        text-align: center;
+    }
+    .msgecard{
+        width: 450px;
+        height: 500px;
+        background-image: url(images/messagecardbg.jpg);
+        background-position: center;
+        text-align: center;
+        border-radius: 20px;
+        color: black;
+    
+    }
+    .submit{
+        width: 100px;
+        height: 40px;
+        border-radius: 10px;
+        border-style: 3px black;
+        font-size: x-large;
+        font-weight: bold;
+        background-color: rgb(238, 222, 180);
+        box-shadow: 5px 5px 8px rgb(159, 156, 135);
+    }
+    .last{
+        color: bisque;
+        text-align: center;
+        font-size: x-large;
+    }
+    .thanks{
+        color: blanchedalmond;
+        text-align: center;
+    }
+    .copy{
+        text-align: right;
+        color: aliceblue;
+    }
+    .lc{
+        color: blanchedalmond;
+        text-align: center;
+    }
+</style>
+<body>
+    <img src="images/logo.png" width="150px" align="left">
+    <br><br><br>
+    <section class="nav">
+    <nav>
+        <a href="home.html" class="nava">HOME |</a>
+        <a href="about.html" class="nava">ABOUT US |</a>
+        <a href="menu.html" class="nava">MENU CARD |</a>
+        <a href="chefs.html" class="nava">OUR CHEFS |</a>
+        <a href="reservation.html" class="nava">RESERVATION |</a>
+        <a href="contact.html" class="nava">CONTACT US</a>
+    </nav>
+    </section>
+    <br>
+    <br>
+    <br>
+    <h1 class="heading">WE'D LOVE TO HEAR FROM YOU</h1>
+    <h2 class="subheading">Have a question, planning a special occasion, or simply want to say hello? We're always happy to connect with you.</h2>
+    <div class="location">
+    <div class="card">
+       <h2>Vora Location</h2><br>
+       <a href="https://maps.app.goo.gl/LZKkSwBxdom5yoFU6">Your Destination</a>
+    </div>
+    <div class="card">
+        <h2>Contact Number</h2><br>
+        <h4>+91 93445 14586</h4>
+    </div>
+    <div class="card">
+        <h2>Email Address</h2><br>
+        <a href="www.sanjaysasi5281.gmail.com">Send Email</a>
+    </div>
+    <div class="card">
+        <h2>Opening Hours</h2><br>
+        <h4>10:00AM to 11:00PM</h4>
+    </div>
+    </div>
+    <br><br>
+    <section class="msge">
+        <h1>SEND US A MESSAGE</h1>
+        <center>
+        <div class="msgecard">
+            <br>
+            <label>Full Name :</label>
+            <input type="text" placeholder="Enter your name" required><br><br>
+            <label>Email Address :</label>
+            <input type="email" placeholder="Enter your email" required><br><br>
+            <label>Phone Number :</label>
+            <input type="tel" placeholder="Your Mobile Number" required><br><br>
+            <label>Subject :</label>
+            <input type="text" placeholder="Reason"><br><br>
+            <label>Your Message</label>
+            <input type="message" required><br><br>
+            <form onsubmit="showMessage(event)">
+                <button class="submit" id="submit">Submit</button>
+                </form>
+        </div>
+        </center>
+    </section>
+    <h4 class="last">Discover our latest dishes, special offers, and unforgettable moments.</h4>
+    <br>
+    <h2 class="thanks">THANKS FOR VISITING !</h2>
+    <hr>
+     <img src="images/logo.png" width="150px" align="left">
+    <br><br><br>
+    <p class="copy">© 2026 Vora Restaurant. All Rights Reserved.</p>
+    <p class="lc">Vora Restaurant<br> Monday Market<br> K.K. Dist - 629 806</p>
+    <script>
+        function showMessage(event){
+            event.preventDefault();
+            let Name = document.getElementById("submit").value; alert("Your Information Submitted. “We value your Message.”");
+        }
+    </script>
+    
+</body>
+</html>

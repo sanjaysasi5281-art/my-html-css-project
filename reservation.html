@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation-VORA Restaurent</title>
+</head>
+<style>
+    body{
+        background-color: black;
+    }
+    .nava{
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    .banner{
+        width: 1200px;
+        height: 500px;
+        border-radius: 20px;
+    
+    }
+    .nav{
+        text-align: right;
+    }
+    .heading{
+        color: bisque;
+        text-align: center;
+        font-size: 40px;
+    }
+    .quote{
+        color: bisque;
+        text-align: center;
+
+    }
+    .form{
+        padding: 30px;
+        background-color:bisque;
+        border-radius: 40px;
+        box-shadow: 5px 5px 10px rgb(246, 228, 139);
+        font-size: 25px;
+        width: 600px;
+        text-align: center;
+        background-image: url(images/reservation\ background.jpg);
+        background-position: right;
+        font-weight: bolder;
+    
+    }
+    .submit{
+        width: 100px;
+        height: 40px;
+        border-radius: 10px;
+        border-style: 3px black;
+        font-size: x-large;
+        font-weight: bold;
+        background-color: rgb(238, 222, 180);
+        box-shadow: 5px 5px 8px rgb(159, 156, 135);
+    }
+
+</style>
+<body> 
+    <img src="images/logo.png" width="150px" align="left">
+    <br><br><br>
+    <section class="nav">
+    <nav>
+        <a href="home.html" class="nava">HOME |</a>
+        <a href="about.html" class="nava">ABOUT US |</a>
+        <a href="menu.html" class="nava">MENU CARD |</a>
+        <a href="chefs.html" class="nava">OUR CHEFS |</a>
+        <a href="reservation.html" class="nava">RESERVATION |</a>
+        <a href="contact.html" class="nava">CONTACT US</a>
+    </nav>
+    </section>
+    <br>
+    <br>
+    <br>
+    <center>
+    <img class="banner" src="images/reservation banner.jpg" width="500px">
+    </center>
+    <h1 class="heading">Reserve Your Table</h1>
+    <h2 class="quote">An unforgettable dining experience awaits you. Reserve your table and enjoy delicious moments with us.</h2> 
+    <center>
+    <div class="form">
+    
+            <label class="label">Name :</label>
+               <input type="text" placeholder="Enter Your Name" required >
+               <br><br>
+            
+            
+                <label class="label">Email ID :</label>
+                <input type="email" placeholder="Enter Your Email" required>
+                <br><br>
+            
+            
+                <label class="label">Mobile Number :</label>
+                <input type="tel" placeholder="Your Phone Number" required>
+                <br><br>
+            
+            
+                <label class="label">Date :</label>
+                <input type="date" placeholder="Booking Date" required>
+                <br><br>
+            
+            
+                <label class="label">Time :</label>
+                <input type="time" placeholder="Booking Time" required>
+                <br><br>
+            
+            
+                <label class="label">Guests :</label>
+                <input type="number" placeholder="Number of Peoples" required>
+                <br><br>
+        
+            
+                <label class="label">Seating Preference :</label>
+                <input type="text" placeholder="Indoor/Outdoor" required>
+                <br><br>
+            
+                <label class="label">Occation :</label>
+                <input type="text" placeholder="Birthday/Anniversary/Others" required>
+                <br><br>
+            
+                <label class="label">Special Requests :</label>
+                <input type="text" placeholder="Additional Requirements"><br><br>
+                <form onsubmit="showMessage(event)">
+                <button class="submit" id="submit">Submit</button>
+                </form>
+    </div>
+    </center>
+    <script>
+        function showMessage(event){
+            event.preventDefault();
+            let Name = document.getElementById("submit").value; alert("Your Information Submitted. Welcome to Vora");
+        }
+    </script>
+
+</body>
+</html>

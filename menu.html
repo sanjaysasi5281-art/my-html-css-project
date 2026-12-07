@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu-Vora Restaurent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Kaushan+Script&family=Lemon&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Kaushan+Script&family=Lemon&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+VIC:wght@100..400&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Kaushan+Script&family=Lemon&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+VIC:wght@100..400&family=Roboto+Slab:wght@100..900&family=Seymour+One&display=swap" rel="stylesheet">
+
+</head>
+<style>
+    body{
+        background-color: black;
+    }
+    .nava{
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    .vo{
+        color: antiquewhite;
+        text-align: center;
+        font-size: 70px;
+         font-family: "Lobster Two", sans-serif;
+         font-weight: 700;
+         font-style: normal;
+         line-height: 0.4;
+    }
+    .mon{
+        color: bisque;
+        text-align: center;
+        font-size: 30px;
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+    }
+    .menucard{
+        display: flex;
+        gap: 40px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .card{
+         width: 200px;
+        height: 160px;
+        background-color: #fad250;
+        border-radius: 20px;
+        box-sizing: border-box;
+        text-align: center;
+        cursor: pointer;
+        transition: 0.6s;
+    }
+    .card{
+        background-image:url("images/interior.jpg");
+        background-position:center;
+    }
+    .card p{
+        opacity: 0;
+        transition: 0.6s;
+        font-family: "Lobster Two", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    }
+    .card:hover p{
+        opacity: 1;
+    }
+    .card:hover{
+        transform: translateY(-8px);
+    }
+    .dis{
+        color:bisque;
+        text-align: center;
+        font-size: 60px;
+    }
+    .fr{
+        color: antiquewhite;
+        text-align: center;
+    }
+    .quote{
+        color:bisque;
+        text-align: center;
+        font-size: 30px;
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    .at{
+        color:bisque;
+        text-align: center;
+        font-size: 30px;
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    .ex{
+        color: bisque;
+        text-align: center;
+        font-size: 30px;
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    .ind{
+        color: blanchedalmond;
+        text-align: center;
+        line-height: 0%;
+        text-decoration: underline;
+    }
+    .arab{
+        color: blanchedalmond;
+        text-align: center;
+        text-decoration: underline;
+    }
+</style>
+<body>
+    <img src="images/logo.png" width="200px" align="left">
+    <h1 class="vo">Vora Restaurent</h1>
+    <h2 class="mon">Monday Market</h2>
+    <center>
+    <nav>
+        <a href="home.html" class="nava">HOME |</a>
+        <a href="about.html" class="nava">ABOUT US |</a>
+        <a href="menu.html" class="nava">MENU CARD |</a>
+        <a href="chefs.html" class="nava">OUR CHEFS |</a>
+        <a href="reservation.html" class="nava">RESERVATION |</a>
+        <a href="contact.html" class="nava">CONTACT US</a>
+    </nav>
+    </center>
+    <hr>
+    <h2 class="dis">"Discover our Delicious Menu"</h2>
+    <h3 class="fr">Fresh Ingredients | Authentic Taste | Premium Quality</h3>
+    <section class="Menu">
+        <h2>MENU CARDS</h2>
+        <div class="menucard">
+            <div class="card">
+                <h1>Starters</h1>
+                <p>Chicken 65<br> Paneer Tikka<br> French Fries</p>
+            </div>
+            <div class="card">
+                <h1>Soups</h1>
+                <p>Tomato Soup<br> Chicken Soup<br> Mushroom Soup</p> 
+            </div>
+            <div class="card">
+                <h1>Indian Main Course</h1>
+                <p>Butter Chicken<br> Paneer Butter Masala</p>
+            </div>
+            <div class="card">
+                <h1>Biryani</h1>
+                <p>Chicken Biryani<br> Mutton Biryani<br> Veg Biryani</p>
+            </div>
+            <div class="card">
+                <h1>Chinese</h1>
+                <p>Noodles<br> Fried Rice<br> Manchurian</p>
+            </div>
+            <div class="card">
+                <h1>Burgers & Sandwiches</h1>
+                <p>Chicken Burger<br> Veg Burger</p>
+            </div>
+            <div class="card">
+                <h1>Pizza</h1>
+                <p>Margherita<br> Chicken Pizza</p>
+            </div>
+            <div class="card">
+                <h1>Desserts</h1>
+                <p>Brownie<br> Ice Cream<br> Gulab Jamun</p>
+            </div>
+            <div class="card">
+                <h1>Bevarages</h1>
+                <p>Fresh Juice<br> Milkshakes<br> Mojito</p>
+            </div>
+        </div>
+    </section>
+    <br>
+    <img src="images/ricewithquote.jpg" width="260px" align="right">
+    <h1 class="ind">Indian Main Course</h1>
+    <p class="quote"><br>&#10132Butter Chicken Masala,
+      &#10132Mutton Rogan Josh<br>
+      &#10132Chicken Korma,
+      &#10132Paneer Lababdar<br>
+      &#10132Vegetable Kurma,
+      &#10132Fish Masala<br>
+      &#10132Prawn Masala,
+      &#10132Chicken Pepper Masala</p>
+      <br>
+      <br>
+    <img src="images/chicken.jpg" width="200px" align="left">
+    <h1 class="arab">&#10004Arabian Course</h1>
+    <p class="at"><br>&#9733Chicken Mandi
+    &#9733Mutton Mandi<br>
+    &#9733Chicken Madfoon,
+    &#9733Mutton Madfoon<br>
+    &#9733Chicken Kabsa,
+    &#9733Mutton Kabsa<br>
+    &#9733Chicken Majboos,
+    &#9733Fish Mandi</p>
+    <img src="images/chicken biriyani.jpg" width="200px" align="right">
+    <h1></h1>
+    <p class="ex"><br><br><br>&#10148Chicken Lollipop,
+    &#10148Chicken 65<br>
+    &#10148Crispy Chilli Chicken,
+    &#10148Dragon Chicken<br>
+    &#10148Chicken Manchurian,
+    &#10148Honey Chilli Potato<br>
+    &#10148Spring Rolls,
+    &#10148Crispy Corn<br>
+    &#10148Gobi Manchurian,
+    &#10148Paneer Chilli</p>
+   
+</body>
+</html>
